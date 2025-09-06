@@ -4106,10 +4106,10 @@ dotenv@^17.2.0:
   resolved "https://registry.yarnpkg.com/dotenv/-/dotenv-17.2.1.tgz#6f32e10faf014883515538dc922a0fb8765d9b32"
   integrity sha512-kQhDYKZecqnM0fCnzI5eIv5L4cAe/iRI+HqMbO/hbRdTAeXDG+M9FjipUxNfbARuEg4iHIbhnhs78BCHNbSxEQ==
 
-dots-wrapper@^3.12.1:
-  version "3.12.2"
-  resolved "https://registry.yarnpkg.com/dots-wrapper/-/dots-wrapper-3.12.2.tgz#fb283435cd52d97adbefbdc948f7fe0ac4bdabd8"
-  integrity sha512-nhj12s8Dze9DjbMZybYebosO9LsLEqG/V43T6/rXMWnk3jQuxexR6AyZYkj91ulavO/+TojxBTln0KaiA3Dswg==
+dots-wrapper@^3.12.4:
+  version "3.12.4"
+  resolved "https://registry.yarnpkg.com/dots-wrapper/-/dots-wrapper-3.12.4.tgz#798b9c98d8c2c7341a36adbe20fb8c2c83fcd90d"
+  integrity sha512-ZkRyCasMFyh8Js5FPtbFZSMZ6dlijLeuKWYsHgIZLsfmHvbCjXZ1dfoXgqPgOHp8SmrPXZT5kZaQqgp5QxOAjg==
   dependencies:
     axios "^1.11.0"
 
